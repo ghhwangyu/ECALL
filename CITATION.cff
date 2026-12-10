@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the accompanying paper."
+title: "ECALL for Blind Deconvolution"
+type: software
+authors:
+  - family-names: Haltmeier
+    given-names: Markus
+  - family-names: Hwang
+    given-names: Gyeongha
+preferred-citation:
+  type: article
+  title: "ECALL: Estimation-calibrated learning for joint deconvolution and kernel inference from unpaired data"
+  authors:
+    - family-names: Haltmeier
+      given-names: Markus
+    - family-names: Hwang
+      given-names: Gyeongha
+  journal: "Journal of Inverse and Ill-Posed Problems"
+  volume: 33
+  issue: 5
+  start: 647
+  end: 664
+  year: 2025
+  doi: "10.1515/jiip-2025-0007"
+  url: "https://doi.org/10.1515/jiip-2025-0007"

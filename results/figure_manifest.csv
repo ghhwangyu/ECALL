@@ -1,0 +1,5 @@
+figure,dataset,example_index,saved_asset,width_px,height_px,sha256
+6,Flowers,5,Flowers/reconstruction_comparison5_Flowers.png,794,861,729f7d2010fb940557ca8474c22a9798155dced197c760f98e0e39c1dadb3dbb
+7,Flowers,7,Flowers/reconstruction_comparison7_Flowers.png,794,861,2037dea2e1c205a587e728d6524f6dde8a0edb01d21899cf6cf5c3f09c656b31
+8,AFHQ,5,afhq/reconstruction_comparison5_AFHQ.png,794,861,4605794cbcbcae2cb4297ed268596ad93e1b26a7df6cfe32d497d87a9e58fafd
+9,AFHQ,9,afhq/reconstruction_comparison9_AFHQ.png,794,861,731a6b2c14d688df7795877431d6543bc9db9bcd3b19bcdb202edd6fe34e30df
